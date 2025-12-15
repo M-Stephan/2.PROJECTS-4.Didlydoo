@@ -1,0 +1,204 @@
+[
+  {
+    "id": "40cba8d8ab52",
+    "name": "Didlydoo Presents",
+    "author": "Wozniak Grp 3",
+    "description": "A simple app to create events and allow users to submit their attendance",
+    "dates": [
+      "2025-04-08",
+      "2025-04-09",
+      "2025-04-10",
+      "2025-04-11"
+    ],
+    "created_at": "2025-04-07T10:10:06.834Z",
+    "num_modification": 0,
+    "last_modification": "2025-04-07T10:10:06.834Z",
+    "attendees": [
+      {
+        "name": "Stephan",
+        "dates": [
+          {
+            "date": "2025-04-08",
+            "available": true
+          },
+          {
+            "date": "2025-04-09",
+            "available": true
+          },
+          {
+            "date": "2025-04-10",
+            "available": true
+          },
+          {
+            "date": "2025-04-11",
+            "available": true
+          }
+        ]
+      },
+      {
+        "name": "Hugo",
+        "dates": [
+          {
+            "date": "2025-04-08",
+            "available": false
+          },
+          {
+            "date": "2025-04-09",
+            "available": false
+          },
+          {
+            "date": "2025-04-10",
+            "available": false
+          },
+          {
+            "date": "2025-04-11",
+            "available": false
+          }
+        ]
+      },
+      {
+        "name": "Valentin",
+        "dates": [
+          {
+            "date": "2025-04-08",
+            "available": true
+          },
+          {
+            "date": "2025-04-09",
+            "available": false
+          },
+          {
+            "date": "2025-04-10",
+            "available": true
+          },
+          {
+            "date": "2025-04-11",
+            "available": false
+          }
+        ]
+      },
+      {
+        "name": "Pierre",
+        "dates": [
+          {
+            "date": "2025-04-08",
+            "available": false
+          },
+          {
+            "date": "2025-04-11",
+            "available": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "036d0ff49f09",
+    "name": "Didlydoo TEST ",
+    "author": "Wozniak Grp 3",
+    "description": "Test to show event empty dates",
+    "dates": [
+      "2025-04-08",
+      "2025-04-09",
+      "2025-04-10",
+      "2025-04-11"
+    ],
+    "created_at": "2025-04-07T10:18:01.965Z",
+    "num_modification": 0,
+    "last_modification": "2025-04-07T10:18:01.965Z",
+    "attendees": [
+      {
+        "name": "Stéphan",
+        "dates": [
+          {
+            "date": "2025-04-08",
+            "available": false
+          },
+          {
+            "date": "2025-04-09",
+            "available": false
+          },
+          {
+            "date": "2025-04-10",
+            "available": false
+          },
+          {
+            "date": "2025-04-11",
+            "available": false
+          }
+        ]
+      },
+      {
+        "name": "Hugo",
+        "dates": []
+      },
+      {
+        "name": "Valentin",
+        "dates": [
+          {
+            "date": "2025-04-08",
+            "available": false
+          },
+          {
+            "date": "2025-04-10",
+            "available": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "990d7cac05b1",
+    "name": "Stephan TechTalk",
+    "author": "NDC Studio",
+    "description": "Techtalk of stephan on subject SSH",
+    "dates": [
+      "2025-04-10"
+    ],
+    "created_at": "2025-04-07T10:14:13.769Z",
+    "num_modification": 0,
+    "last_modification": "2025-04-07T10:14:13.769Z",
+    "attendees": [
+      {
+        "name": "Stephan",
+        "dates": [
+          {
+            "date": "2025-04-10",
+            "available": true
+          }
+        ]
+      },
+      {
+        "name": "Hugo",
+        "dates": [
+          {
+            "date": "2025-04-10",
+            "available": true
+          }
+        ]
+      },
+      {
+        "name": "Valentin",
+        "dates": [
+          {
+            "date": "2025-04-10",
+            "available": true
+          }
+        ]
+      },
+      {
+        "name": "Pierre",
+        "dates": []
+      },
+      {
+        "name": "Kamal",
+        "dates": [
+          {
+            "date": "2025-04-10",
+            "available": false
+          }
+        ]
+      }
+    ]
+  }
+]

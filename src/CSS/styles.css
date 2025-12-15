@@ -1,0 +1,27 @@
+body {
+  width: 98vw;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Orbitron", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-style: normal;
+  letter-spacing: 1.5px;
+  background-image: url("/bg.png");
+  background-size: cover;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  color: rgb(216, 216, 216);
+}
+
+#header {
+  width: 95vw;
+  margin: 0 auto;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  text-align: center;
+  background-color: rgba(92, 92, 92, 0.85);
+  color: rgb(216, 216, 216);
+}
